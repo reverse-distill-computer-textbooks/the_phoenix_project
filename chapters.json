@@ -1,0 +1,182 @@
+[
+  {
+    "title": "01 · Inventory Before Prioritization",
+    "file": "chapters/01.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "02 · Redefining an Outage",
+    "file": "chapters/02.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "03 · Making Escalation Reproducible",
+    "file": "chapters/03.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "04 · Time-Boxed Intake",
+    "file": "chapters/04.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "05 · Observing the Handoff",
+    "file": "chapters/05.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "06 · Separate Evidence From Hypothesis",
+    "file": "chapters/06.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "07 · Finding the System Boundary",
+    "file": "chapters/07.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "08 · Tracking Work Without Punishing Reporting",
+    "file": "chapters/08.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "09 · Front-Line Updates and Clear Ownership",
+    "file": "chapters/09.md",
+    "part": "Make work visible"
+  },
+  {
+    "title": "10 · Find the Step That Sets the Pace",
+    "file": "chapters/10.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "11 · Count the Work That Never Gets a Card",
+    "file": "chapters/11.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "12 · Reserve Scarce Review for Work That Needs It",
+    "file": "chapters/12.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "13 · Shield the Step You Depend On",
+    "file": "chapters/13.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "14 · Finish Before Starting Another Ticket",
+    "file": "chapters/14.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "15 · Leave Room for Variable Demand",
+    "file": "chapters/15.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "16 · Make Handoffs Smaller and Testable",
+    "file": "chapters/16.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "17 · Choose the Next Job With the Whole Queue in View",
+    "file": "chapters/17.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "18 · Read the Flow Data and Remeasure the Constraint",
+    "file": "chapters/18.md",
+    "part": "Improve flow"
+  },
+  {
+    "title": "19 · Release in a reversible slice",
+    "file": "chapters/19.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "20 · Shrink the batch before speeding up the pipeline",
+    "file": "chapters/20.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "21 · Move durable feedback into the cheapest stage",
+    "file": "chapters/21.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "22 · Monitor the service promise, not just the machine",
+    "file": "chapters/22.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "23 · Prove the fallback preserves a usable experience",
+    "file": "chapters/23.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "24 · Make on-call evidence reusable",
+    "file": "chapters/24.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "25 · Delete toil by changing the underlying work",
+    "file": "chapters/25.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "26 · Improve a runbook by rehearsing it",
+    "file": "chapters/26.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "27 · Use release evidence to choose the next improvement",
+    "file": "chapters/27.md",
+    "part": "Shorten feedback"
+  },
+  {
+    "title": "28 · Run experiments that can prove you wrong",
+    "file": "chapters/28.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "29 · Make learning repeatable",
+    "file": "chapters/29.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "30 · Keep lending metrics honest",
+    "file": "chapters/30.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "31 · Govern risk without blocking every change",
+    "file": "chapters/31.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "32 · Practice recovery before the busy season",
+    "file": "chapters/32.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "33 · Make suppliers accountable for the whole handoff",
+    "file": "chapters/33.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "34 · Transfer ownership with evidence",
+    "file": "chapters/34.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "35 · Plan the next ninety days",
+    "file": "chapters/35.md",
+    "part": "Make learning routine"
+  },
+  {
+    "title": "Application guide",
+    "file": "chapters/application.md",
+    "part": "Application"
+  }
+]
